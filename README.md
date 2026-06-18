@@ -5,7 +5,7 @@
 By default it scans:
 
 ```bash
-/home/victor/.codex/sessions
+${HOME}/.codex/sessions
 ```
 
 ## Usage
